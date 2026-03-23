@@ -23,9 +23,7 @@
 </p>
 
 ---
-
 ## 👨‍💻 About Me
-
 - 🎓 B.Tech Student (Cybersecurity / Tech Enthusiast)  
 - 🛡️ Interested in **Cybersecurity & Networking**  
 - 🐍 Python Developer  
@@ -35,15 +33,12 @@
 ---
 
 ## 🛠️ Skills
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,linux,git,github,c,cpp" />
 </p>
 
 ---
-
 ## 📊 GitHub Overview
-
 <p align="center">
  
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniSam-STU&layout=compact&theme=tokyonight&langs_count=8&cache_seconds=604800" />
@@ -56,10 +51,10 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniSam-STU&theme=tokyonight&cache_seconds=604800" />
 </p>
+
 ---
 
 ## 🚀 Projects
-
 <p align="center">
   <a href="https://github.com/DaniSam-STU/Android-Mobile-Device-Forensic-Investigation">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=DaniSam-STU&repo=Android-Mobile-Device-Forensic-Investigation&theme=tokyonight" />
