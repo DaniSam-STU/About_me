@@ -8,7 +8,7 @@
 </p>
 
 ---
-
+# Contact Information
 <!-- ================= SOCIAL ================= -->
 <p align="center">
   <a href="https://github.com/DaniSam-STU">
