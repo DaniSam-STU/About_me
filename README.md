@@ -42,18 +42,20 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DaniSam-STU&show_icons=true&theme=tokyonight" />
+ 
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniSam-STU&layout=compact&theme=tokyonight&langs_count=8&cache_seconds=604800" />
 </p>
-
-## 📈 Contributions
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniSam-STU&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=DaniSam-STU&theme=tokyonight&hide_border=true&cache_seconds=604800" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaniSam-STU&theme=tokyonight&cache_seconds=604800" />
+</p>
 ---
 
 ## 🚀 Projects
